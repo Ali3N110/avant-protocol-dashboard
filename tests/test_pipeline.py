@@ -73,6 +73,23 @@ class Stress(unittest.TestCase):
         self.assertAlmostEqual(last["senior_pct"], 100)
 
 
+class Publish(unittest.TestCase):
+    def test_only_new_data_is_published(self):
+        import json
+        from avant.build import unchanged
+        with tempfile.TemporaryDirectory() as d:
+            def put(n, x):
+                with open(os.path.join(d, n + ".json"), "w", encoding="utf-8") as f:
+                    json.dump(x, f)
+            put("health", {"status": "ok"})
+            put("meta", {"generated_at": "a", "day": 1})
+            self.assertTrue(unchanged({"meta": {"generated_at": "b", "day": 1}}, d))
+            self.assertFalse(unchanged({"meta": {"generated_at": "b", "day": 2}}, d))
+            self.assertFalse(unchanged({"meta": {"generated_at": "b", "day": 1}, "new": {}}, d))
+            put("health", {"status": "failed"})
+            self.assertFalse(unchanged({"meta": {"generated_at": "b", "day": 1}}, d))
+
+
 class Yields(unittest.TestCase):
     def test_growth(self):
         s = {"2026-01-01": 1.0, "2026-01-08": 1.002}

@@ -436,6 +436,18 @@ def outputs(caches, fams, px, last, ext, snaps, archives, ver, rep):
     return files
 
 
+def unchanged(files, folder=DATA):
+    """True when the published files already say the same. Check times and the live side of the checks do not count as data."""
+    if load(os.path.join(folder, "health.json"), {}).get("status") != "ok" or os.path.exists(os.path.join(folder, "validation_failed.json")):
+        return False
+    skip = ("checked_at", "generated_at")
+    for n, x in files.items():
+        old, new = load(os.path.join(folder, n + ".json")), json.loads(json.dumps(x))
+        if not isinstance(old, dict) or {k: v for k, v in old.items() if k not in skip} != {k: v for k, v in new.items() if k not in skip}:
+            return False
+    return True
+
+
 def publish(files, rep):
     stage = os.path.join(DATA, ".staging")
     shutil.rmtree(stage, ignore_errors=True)
@@ -506,6 +518,9 @@ def run(last=None):
         print("VALIDATION FAILED: nothing published")
         return 2
     files = outputs(caches, fams, px, last, ext, snaps, archives, ver, rep)
+    if unchanged(files):
+        print("checked, nothing new since", last)
+        return 0
     publish(files, rep)
     for f in FKEYS:                                            # snapshots are archived only together with data that passed
         Q.archive(os.path.join(DATA, "archive"), f, snaps[f])
