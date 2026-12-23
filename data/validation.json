@@ -505,36 +505,36 @@
    "id": "tvl_avant",
    "name": "Total TVL now: contracts and Avant's own TVL figure",
    "status": "pass",
-   "a": 123923475.3969,
-   "b": 123887893.7265,
-   "diff_pct": 0.0287,
+   "a": 123929591.8107,
+   "b": 123899647.3696,
+   "diff_pct": 0.0242,
    "tolerance_pct": 3
   },
   {
    "id": "tvl_llama_avalanche",
    "name": "Avalanche TVL now: contracts and DefiLlama",
    "status": "pass",
-   "a": 90803711.5026,
+   "a": 90804626.2591,
    "b": 90742649.0,
-   "diff_pct": 0.0672,
+   "diff_pct": 0.0683,
    "tolerance_pct": 5
   },
   {
    "id": "tvl_llama_ethereum",
    "name": "Ethereum TVL now: contracts and DefiLlama",
    "status": "pass",
-   "a": 22601069.2858,
+   "a": 22601665.809,
    "b": 22615516.0,
-   "diff_pct": 0.0639,
+   "diff_pct": 0.0612,
    "tolerance_pct": 5
   },
   {
    "id": "tvl_llama_ink",
    "name": "Ink TVL now: contracts and DefiLlama",
    "status": "pass",
-   "a": 10518694.6084,
+   "a": 10523299.7426,
    "b": 10566166.0,
-   "diff_pct": 0.4493,
+   "diff_pct": 0.4057,
    "tolerance_pct": 5
   },
   {
