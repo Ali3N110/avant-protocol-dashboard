@@ -1,0 +1,630 @@
+{
+ "as_of": "2026-12-22T23:59:59Z",
+ "nav": 89369914.48453763,
+ "assets": 741696560.7497414,
+ "debt": 652326662.7302742,
+ "assets_to_debt_pct": 113.700175560112,
+ "breakdown": [
+  {
+   "category": "Stablecoins",
+   "name": "USDe",
+   "value": 528887410.47,
+   "chains": {
+    "Plasma": 162698327.88,
+    "Robinhood": 115160988.32,
+    "Ink": 104911441.07,
+    "Monad": 56707271.22,
+    "Base": 54417690.9,
+    "Solana": 18815390.57,
+    "Ethereum": 16176259.53,
+    "Berachain": 40.97
+   }
+  },
+  {
+   "category": "Stablecoins",
+   "name": "syrupUSDT",
+   "value": 76170900.19,
+   "chains": {
+    "Ethereum": 76170900.19
+   }
+  },
+  {
+   "category": "Stablecoins",
+   "name": "syrupUSDG",
+   "value": 58369047.88,
+   "chains": {
+    "Robinhood": 58369047.88
+   }
+  },
+  {
+   "category": "Stablecoins",
+   "name": "syrupUSDC",
+   "value": 42424996.73,
+   "chains": {
+    "Ethereum": 36894333.82,
+    "Arc": 5530662.91
+   }
+  },
+  {
+   "category": "Stablecoins",
+   "name": "USDC",
+   "value": 19071449.96,
+   "chains": {
+    "Unknown": 12242226.31,
+    "Solana": 6519154.76,
+    "Avalanche": 171289.99,
+    "Ethereum": 138504.85,
+    "Arc": 150.64,
+    "Bsc": 109.74,
+    "Ink": 13.68
+   }
+  },
+  {
+   "category": "Stablecoins",
+   "name": "USDT0",
+   "value": 17932.49,
+   "chains": {
+    "Plasma": 17906.77,
+    "Mantle": 25.72
+   }
+  },
+  {
+   "category": "Stablecoins",
+   "name": "USDat PT 8/27/26",
+   "value": 101.81,
+   "chains": {
+    "Ethereum": 101.81
+   }
+  },
+  {
+   "category": "Stablecoins",
+   "name": "USDat",
+   "value": 49.72,
+   "chains": {
+    "Bsc": 49.72
+   }
+  },
+  {
+   "category": "Stablecoins",
+   "name": "sUSDe",
+   "value": 22.74,
+   "chains": {
+    "Mantle": 22.74
+   }
+  },
+  {
+   "category": "Stablecoins",
+   "name": "USDS",
+   "value": 17.61,
+   "chains": {
+    "Ethereum": 17.61
+   }
+  },
+  {
+   "category": "Stablecoins",
+   "name": "wsrUSD",
+   "value": 12.96,
+   "chains": {
+    "Sei": 12.96
+   }
+  },
+  {
+   "category": "Stablecoins",
+   "name": "savUSD",
+   "value": 9.44,
+   "chains": {
+    "Ethereum": 9.44
+   }
+  },
+  {
+   "category": "Stablecoins",
+   "name": "USDT",
+   "value": 8.54,
+   "chains": {
+    "Ethereum": 8.54
+   }
+  },
+  {
+   "category": "Stablecoins",
+   "name": "USDf",
+   "value": 3.95,
+   "chains": {
+    "Ethereum": 3.95
+   }
+  },
+  {
+   "category": "Stablecoins",
+   "name": "eUSDe",
+   "value": 1.81,
+   "chains": {
+    "Ethereum": 1.81
+   }
+  },
+  {
+   "category": "Stablecoins",
+   "name": "RE_PEND_PT_SUSDE_25SEP2025_ETH",
+   "value": 1.02,
+   "chains": {
+    "Ethereum": 1.02
+   }
+  },
+  {
+   "category": "Stablecoins",
+   "name": "RLUSD",
+   "value": -14042236.81,
+   "chains": {
+    "Ethereum": -14042236.81
+   }
+  },
+  {
+   "category": "Stablecoins",
+   "name": "PYUSD",
+   "value": -56183108.22,
+   "chains": {
+    "Ethereum": -33118416.78,
+    "Solana": -23064691.44
+   }
+  },
+  {
+   "category": "Stablecoins",
+   "name": "USDC",
+   "value": -91175267.61,
+   "chains": {
+    "Base": -44075265.49,
+    "Monad": -40438547.62,
+    "Arc": -4917400.66,
+    "Solana": -1744033.18,
+    "Mantle": -20.66
+   }
+  },
+  {
+   "category": "Stablecoins",
+   "name": "USDG",
+   "value": -152982290.6,
+   "chains": {
+    "Robinhood": -152982290.6
+   }
+  },
+  {
+   "category": "Stablecoins",
+   "name": "USDT0",
+   "value": -159281157.35,
+   "chains": {
+    "Plasma": -148559685.79,
+    "Monad": -10721471.56
+   }
+  },
+  {
+   "category": "Stablecoins",
+   "name": "USDT",
+   "value": -162769949.76,
+   "chains": {
+    "Ink": -94240054.28,
+    "Ethereum": -68529895.48
+   }
+  },
+  {
+   "category": "Other",
+   "name": "HYPE",
+   "value": 14244377.38,
+   "chains": {
+    "Unknown": 14244376.07,
+    "Hyperevm": 1.31
+   }
+  },
+  {
+   "category": "Other",
+   "name": "JLP",
+   "value": 2488610.31,
+   "chains": {
+    "Solana": 2488610.31
+   }
+  },
+  {
+   "category": "Other",
+   "name": "WMON",
+   "value": 9691.77,
+   "chains": {
+    "Monad": 9691.77
+   }
+  },
+  {
+   "category": "Other",
+   "name": "MEGA",
+   "value": 1277.54,
+   "chains": {
+    "Megaeth": 1277.54
+   }
+  },
+  {
+   "category": "Other",
+   "name": "SILO",
+   "value": 1108.89,
+   "chains": {
+    "Sonic": 1108.89
+   }
+  },
+  {
+   "category": "Other",
+   "name": "cWMON",
+   "value": 552.86,
+   "chains": {
+    "Monad": 552.86
+   }
+  },
+  {
+   "category": "Other",
+   "name": "PLUME",
+   "value": 471.75,
+   "chains": {
+    "Plume": 471.75
+   }
+  },
+  {
+   "category": "Other",
+   "name": "SOL",
+   "value": 158.89,
+   "chains": {
+    "Solana": 158.89
+   }
+  },
+  {
+   "category": "Other",
+   "name": "XPL",
+   "value": 129.57,
+   "chains": {
+    "Plasma": 129.57
+   }
+  },
+  {
+   "category": "Other",
+   "name": "MORPHO",
+   "value": 122.17,
+   "chains": {
+    "Ethereum": 122.17
+   }
+  },
+  {
+   "category": "Other",
+   "name": "rEUL",
+   "value": 116.96,
+   "chains": {
+    "Ethereum": 116.96
+   }
+  },
+  {
+   "category": "Other",
+   "name": "MON",
+   "value": 62.56,
+   "chains": {
+    "Monad": 62.56
+   }
+  },
+  {
+   "category": "Other",
+   "name": "MNT",
+   "value": 62.26,
+   "chains": {
+    "Mantle": 62.26
+   }
+  },
+  {
+   "category": "Other",
+   "name": "xSILO",
+   "value": 15.8,
+   "chains": {
+    "Ethereum": 15.8
+   }
+  },
+  {
+   "category": "Other",
+   "name": "BERA",
+   "value": 8.49,
+   "chains": {
+    "Berachain": 8.49
+   }
+  },
+  {
+   "category": "Other",
+   "name": "WXPL",
+   "value": 8.25,
+   "chains": {
+    "Plasma": 8.25
+   }
+  },
+  {
+   "category": "Other",
+   "name": "opASF",
+   "value": 6.99,
+   "chains": {
+    "Ethereum": 6.99
+   }
+  },
+  {
+   "category": "Other",
+   "name": "SEI",
+   "value": 5.61,
+   "chains": {
+    "Sei": 5.61
+   }
+  },
+  {
+   "category": "Other",
+   "name": "S",
+   "value": 4.33,
+   "chains": {
+    "Sonic": 4.33
+   }
+  },
+  {
+   "category": "Other",
+   "name": "BNB",
+   "value": 3.97,
+   "chains": {
+    "Bsc": 3.97
+   }
+  },
+  {
+   "category": "Other",
+   "name": "STX",
+   "value": 3.64,
+   "chains": {
+    "Stacks": 3.64
+   }
+  },
+  {
+   "category": "Other",
+   "name": "CVX",
+   "value": 2.66,
+   "chains": {
+    "Ethereum": 2.66
+   }
+  },
+  {
+   "category": "Other",
+   "name": "NECT",
+   "value": 2.05,
+   "chains": {
+    "Berachain": 2.05
+   }
+  },
+  {
+   "category": "Other",
+   "name": "GHO",
+   "value": 1.88,
+   "chains": {
+    "Monad": 1.88
+   }
+  },
+  {
+   "category": "AVAX & Derivatives",
+   "name": "AVAX",
+   "value": 1917.41,
+   "chains": {
+    "Avalanche": 1917.41
+   }
+  },
+  {
+   "category": "AVAX & Derivatives",
+   "name": "WAVAX",
+   "value": 24.27,
+   "chains": {
+    "Avalanche": 24.27
+   }
+  },
+  {
+   "category": "ETH & Derivatives",
+   "name": "ETH",
+   "value": 5843.0,
+   "chains": {
+    "Ethereum": 3718.27,
+    "Base": 1275.82,
+    "Arbitrum": 512.51,
+    "Optimism": 156.42,
+    "Robinhood": 89.56,
+    "Ink": 73.76,
+    "Megaeth": 16.67
+   }
+  },
+  {
+   "category": "ETH & Derivatives",
+   "name": "WETH",
+   "value": 1.56,
+   "chains": {
+    "Ethereum": 1.56
+   }
+  },
+  {
+   "category": "ETH & Derivatives",
+   "name": "ETH Perp (Hyperliquid)",
+   "value": -206393.7,
+   "chains": {
+    "Unknown": -206393.7
+   }
+  },
+  {
+   "category": "BTC & Derivatives",
+   "name": "xSolvBTC",
+   "value": 2.42,
+   "chains": {
+    "Bsc": 2.42
+   }
+  },
+  {
+   "category": "BTC & Derivatives",
+   "name": "BTC Perp (Hyperliquid)",
+   "value": -270977.27,
+   "chains": {
+    "Unknown": -270977.27
+   }
+  },
+  {
+   "category": "Perpetuals",
+   "name": "SOL Perp (Hyperliquid)",
+   "value": -1170670.24,
+   "chains": {
+    "Unknown": -1170670.24
+   }
+  },
+  {
+   "category": "Perpetuals",
+   "name": "HYPE Perp (Hyperliquid)",
+   "value": -14244609.36,
+   "chains": {
+    "Unknown": -14244609.36
+   }
+  }
+ ],
+ "location": [
+  {
+   "category": "Protocol Deployments",
+   "name": "Aave",
+   "value": 40914753.24,
+   "chains": {
+    "Plasma": 14156479.9,
+    "Ink": 10671386.79,
+    "Ethereum": 9755081.6,
+    "Monad": 5547252.04,
+    "Arc": 613262.25,
+    "Avalanche": 171288.58,
+    "Mantle": 2.08
+   }
+  },
+  {
+   "category": "Protocol Deployments",
+   "name": "Morpho",
+   "value": 31037707.26,
+   "chains": {
+    "Robinhood": 16980603.44,
+    "Base": 10281186.77,
+    "Ethereum": 3775917.04
+   }
+  },
+  {
+   "category": "Protocol Deployments",
+   "name": "Maple",
+   "value": 3470647.97,
+   "chains": {
+    "Robinhood": 3470647.97
+   }
+  },
+  {
+   "category": "Protocol Deployments",
+   "name": "Jupiter",
+   "value": 2170325.8,
+   "chains": {
+    "Solana": 2170325.8
+   }
+  },
+  {
+   "category": "Protocol Deployments",
+   "name": "Kamino",
+   "value": 844105.22,
+   "chains": {
+    "Solana": 844105.22
+   }
+  },
+  {
+   "category": "Protocol Deployments",
+   "name": "Merkl",
+   "value": 4092.94,
+   "chains": {
+    "Robinhood": 2472.99,
+    "Base": 1619.95
+   }
+  },
+  {
+   "category": "Protocol Deployments",
+   "name": "Annamite",
+   "value": 3698.58,
+   "chains": {
+    "Ethereum": 3698.58
+   }
+  },
+  {
+   "category": "Protocol Deployments",
+   "name": "Curvance",
+   "value": 552.86,
+   "chains": {
+    "Monad": 552.86
+   }
+  },
+  {
+   "category": "Protocol Deployments",
+   "name": "Euler",
+   "value": 118.76,
+   "chains": {
+    "Ethereum": 118.76
+   }
+  },
+  {
+   "category": "Protocol Deployments",
+   "name": "Silo",
+   "value": 18.23,
+   "chains": {
+    "Ethereum": 16.82,
+    "Avalanche": 1.41
+   }
+  },
+  {
+   "category": "Protocol Deployments",
+   "name": "Feather",
+   "value": 11.79,
+   "chains": {
+    "Sei": 11.79
+   }
+  },
+  {
+   "category": "Protocol Deployments",
+   "name": "Avant",
+   "value": 9.44,
+   "chains": {
+    "Ethereum": 9.44
+   }
+  },
+  {
+   "category": "Protocol Deployments",
+   "name": "Asymmetry",
+   "value": 6.99,
+   "chains": {
+    "Ethereum": 6.99
+   }
+  },
+  {
+   "category": "Protocol Deployments",
+   "name": "Solv",
+   "value": 2.42,
+   "chains": {
+    "Bsc": 2.42
+   }
+  },
+  {
+   "category": "Protocol Deployments",
+   "name": "Dolomite",
+   "value": 2.05,
+   "chains": {
+    "Berachain": 2.05
+   }
+  },
+  {
+   "category": "Protocol Deployments",
+   "name": "Reservoir",
+   "value": 1.18,
+   "chains": {
+    "Sei": 1.18
+   }
+  },
+  {
+   "category": "Pending Deployment",
+   "name": "Pending Deployment",
+   "value": 329902.32,
+   "chains": {}
+  },
+  {
+   "category": "Bridges",
+   "name": "Bridges",
+   "value": 10593954.12,
+   "chains": {}
+  }
+ ]
+}

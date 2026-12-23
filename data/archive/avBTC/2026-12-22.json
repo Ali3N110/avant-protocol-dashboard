@@ -1,0 +1,248 @@
+{
+ "as_of": "2026-12-22T23:59:59Z",
+ "nav": 2108786.353912218,
+ "assets": 5284598.732951018,
+ "debt": 3175814.032201315,
+ "assets_to_debt_pct": 166.4013912454439,
+ "breakdown": [
+  {
+   "category": "BTC & Derivatives",
+   "name": "BTC",
+   "value": 2133510.68,
+   "chains": {
+    "Stacks": 2133510.68
+   }
+  },
+  {
+   "category": "BTC & Derivatives",
+   "name": "BTC.b",
+   "value": 1971.01,
+   "chains": {
+    "Avalanche": 1971.01
+   }
+  },
+  {
+   "category": "BTC & Derivatives",
+   "name": "avBTC",
+   "value": 233.44,
+   "chains": {
+    "Avalanche": 233.44
+   }
+  },
+  {
+   "category": "Other",
+   "name": "STX",
+   "value": 857.67,
+   "chains": {
+    "Stacks": 857.67
+   }
+  },
+  {
+   "category": "Other",
+   "name": "xSILO",
+   "value": 292.54,
+   "chains": {
+    "Avalanche": 292.54
+   }
+  },
+  {
+   "category": "Other",
+   "name": "BNB",
+   "value": 20.93,
+   "chains": {
+    "Bsc": 20.93
+   }
+  },
+  {
+   "category": "Other",
+   "name": "MON",
+   "value": 5.7,
+   "chains": {
+    "Monad": 5.7
+   }
+  },
+  {
+   "category": "Other",
+   "name": "SILO",
+   "value": 3.37,
+   "chains": {
+    "Avalanche": 3.37
+   }
+  },
+  {
+   "category": "ETH & Derivatives",
+   "name": "ETH",
+   "value": 391.94,
+   "chains": {
+    "Ethereum": 328.48,
+    "Arbitrum": 36.76,
+    "Base": 14.32,
+    "Megaeth": 12.38
+   }
+  },
+  {
+   "category": "AVAX & Derivatives",
+   "name": "AVAX",
+   "value": 53.13,
+   "chains": {
+    "Avalanche": 53.13
+   }
+  },
+  {
+   "category": "AVAX & Derivatives",
+   "name": "SAVAX",
+   "value": 1.44,
+   "chains": {
+    "Avalanche": 1.44
+   }
+  },
+  {
+   "category": "Stablecoins",
+   "name": "savUSD",
+   "value": 2800595.99,
+   "chains": {
+    "Monad": 2470677.82,
+    "Avalanche": 329918.17
+   }
+  },
+  {
+   "category": "Stablecoins",
+   "name": "hyAUSD",
+   "value": 310829.9,
+   "chains": {
+    "Monad": 310829.9
+   }
+  },
+  {
+   "category": "Stablecoins",
+   "name": "USDC",
+   "value": 20701.07,
+   "chains": {
+    "Avalanche": 20701.07
+   }
+  },
+  {
+   "category": "Stablecoins",
+   "name": "frxUSD",
+   "value": 13786.84,
+   "chains": {
+    "Ethereum": 13786.84
+   }
+  },
+  {
+   "category": "Stablecoins",
+   "name": "AUSD",
+   "value": 1262.46,
+   "chains": {
+    "Monad": 1262.46
+   }
+  },
+  {
+   "category": "Stablecoins",
+   "name": "DAI.e",
+   "value": 48.53,
+   "chains": {
+    "Avalanche": 48.53
+   }
+  },
+  {
+   "category": "Stablecoins",
+   "name": "USDT",
+   "value": 25.41,
+   "chains": {
+    "Ethereum": 25.41
+   }
+  },
+  {
+   "category": "Stablecoins",
+   "name": "USDT0",
+   "value": 4.24,
+   "chains": {
+    "Megaeth": 4.24
+   }
+  },
+  {
+   "category": "Stablecoins",
+   "name": "avUSD",
+   "value": 2.45,
+   "chains": {
+    "Avalanche": 2.45
+   }
+  },
+  {
+   "category": "Stablecoins",
+   "name": "USDC",
+   "value": -1091606.33,
+   "chains": {
+    "Stacks": -973474.37,
+    "Monad": -118131.96
+   }
+  },
+  {
+   "category": "Stablecoins",
+   "name": "cAUSD",
+   "value": -2084207.7,
+   "chains": {
+    "Monad": -2084207.7
+   }
+  }
+ ],
+ "location": [
+  {
+   "category": "Protocol Deployments",
+   "name": "Zest",
+   "value": 1180737.38,
+   "chains": {
+    "Stacks": 1160036.31,
+    "Avalanche": 20701.07
+   }
+  },
+  {
+   "category": "Protocol Deployments",
+   "name": "Curvance",
+   "value": 579168.06,
+   "chains": {
+    "Monad": 579168.06
+   }
+  },
+  {
+   "category": "Protocol Deployments",
+   "name": "Avant",
+   "value": 329918.17,
+   "chains": {
+    "Avalanche": 329918.17
+   }
+  },
+  {
+   "category": "Protocol Deployments",
+   "name": "Morpho",
+   "value": 13546.32,
+   "chains": {
+    "Ethereum": 12283.86,
+    "Monad": 1262.46
+   }
+  },
+  {
+   "category": "Protocol Deployments",
+   "name": "Silo",
+   "value": 298.36,
+   "chains": {
+    "Avalanche": 298.36
+   }
+  },
+  {
+   "category": "Protocol Deployments",
+   "name": "Aave",
+   "value": 1.44,
+   "chains": {
+    "Avalanche": 1.44
+   }
+  },
+  {
+   "category": "Pending Deployment",
+   "name": "Pending Deployment",
+   "value": 5116.47,
+   "chains": {}
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "as_of": "2026-12-15T23:59:59Z",
+ "nav": 1658742.723894499,
+ "assets": 2709874.356718785,
+ "debt": 1051131.73195597,
+ "assets_to_debt_pct": 257.805399107892,
+ "breakdown": [
+  {
+   "category": "BTC & Derivatives",
+   "name": "kBTC",
+   "value": 1657974.9,
+   "chains": {
+    "Ethereum": 1636528.13,
+    "Ink": 21446.77
+   }
+  },
+  {
+   "category": "Stablecoins",
+   "name": "savUSD",
+   "value": 738322.54,
+   "chains": {
+    "Avalanche": 738322.54
+   }
+  },
+  {
+   "category": "Stablecoins",
+   "name": "USDC",
+   "value": 313433.29,
+   "chains": {
+    "Base": 273447.97,
+    "Ethereum": 39985.32
+   }
+  },
+  {
+   "category": "Stablecoins",
+   "name": "avUSD",
+   "value": 2.28,
+   "chains": {
+    "Monad": 2.28
+   }
+  },
+  {
+   "category": "Stablecoins",
+   "name": "RLUSD",
+   "value": -1051131.73,
+   "chains": {
+    "Ethereum": -1051131.73
+   }
+  },
+  {
+   "category": "Other",
+   "name": "MORPHO",
+   "value": 36.68,
+   "chains": {
+    "Ethereum": 36.68
+   }
+  },
+  {
+   "category": "Other",
+   "name": "MON",
+   "value": 29.67,
+   "chains": {
+    "Monad": 29.67
+   }
+  },
+  {
+   "category": "ETH & Derivatives",
+   "name": "ETH",
+   "value": 64.72,
+   "chains": {
+    "Ethereum": 28.61,
+    "Base": 20.16,
+    "Ink": 15.95
+   }
+  },
+  {
+   "category": "AVAX & Derivatives",
+   "name": "AVAX",
+   "value": 10.28,
+   "chains": {
+    "Avalanche": 10.28
+   }
+  }
+ ],
+ "location": [
+  {
+   "category": "Protocol Deployments",
+   "name": "Morpho",
+   "value": 858828.63,
+   "chains": {
+    "Ethereum": 585396.4,
+    "Base": 273432.23
+   }
+  },
+  {
+   "category": "Protocol Deployments",
+   "name": "Avant",
+   "value": 738322.54,
+   "chains": {
+    "Avalanche": 738322.54
+   }
+  },
+  {
+   "category": "Pending Deployment",
+   "name": "Pending Deployment",
+   "value": 61591.46,
+   "chains": {}
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "generated_at": "2026-12-23T21:49:47Z",
+ "last_complete_day": "2026-12-22",
+ "start": "2024-11-15",
+ "snapshots": {
+  "avUSD": "2026-12-22T23:59:59Z",
+  "avBTC": "2026-12-22T23:59:59Z",
+  "avETH": "2026-12-22T23:59:59Z",
+  "avkBTC": "2026-12-15T23:59:59Z"
+ },
+ "snapshot_archive_start": "2026-12-15",
+ "wallet_start": "2026-10-01",
+ "where_start": "2026-07-01",
+ "pool_start": "2026-01-23"
+}
