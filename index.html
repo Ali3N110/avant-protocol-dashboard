@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Avant Protocol: Backing, Yield and Risk</title>
+<meta name="description" content="What backs Avant's tokens, where the yield comes from, and how much protection the senior tranche has. Daily data read from the contracts, with team-reported figures kept apart. Independent, not affiliated with Avant.">
+<meta name="theme-color" content="#0e0d10">
+<link rel="canonical" href="https://ali3n110.github.io/avant-protocol-dashboard/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Avant Protocol: Backing, Yield and Risk">
+<meta property="og:description" content="What backs avUSD, where the yield comes from, and how thick the cushion is. Updated daily from the contracts.">
+<meta property="og:url" content="https://ali3n110.github.io/avant-protocol-dashboard/">
+<meta property="og:image" content="https://ali3n110.github.io/avant-protocol-dashboard/assets/og.png?v=1">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:creator" content="@0x_Ali3N">
+<meta name="twitter:title" content="Avant Protocol: Backing, Yield and Risk">
+<meta name="twitter:description" content="What backs avUSD, where the yield comes from, and how thick the cushion is.">
+<meta name="twitter:image" content="https://ali3n110.github.io/avant-protocol-dashboard/assets/og.png?v=1">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="data/overview.json" as="fetch" crossorigin>
+<link rel="preload" href="data/meta.json" as="fetch" crossorigin>
+<link rel="stylesheet" href="assets/style.css?v=1">
+<link rel="stylesheet" href="assets/uPlot.min.css">
+<script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap top-row">
+    <a class="brand" href="#overview"><img src="assets/favicon.svg" width="24" height="24" alt=""><span>Avant Protocol monitor</span></a>
+    <div class="status">
+      <span id="health" class="pill" role="status">Loading data</span>
+      <button id="theme" class="icon-btn" type="button" aria-label="Switch theme"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9z" fill="currentColor"/></svg></button>
+    </div>
+  </div>
+  <nav class="wrap nav" aria-label="Sections">
+    <a href="#overview">Overview</a><a href="#tranches">Tranches</a><a href="#stress">Stress</a><a href="#backing">Backing</a><a href="#check">Independent check</a><a href="#deployment">Deployment</a><a href="#yield">Yield</a><a href="#tvl">TVL</a><a href="#flows">Flows</a><a href="#exit">Exit and peg</a><a href="#use">Holders and use</a><a href="#fees">Fees</a><a href="#control">Control</a><a href="#method">Methodology</a>
+  </nav>
+</header>
+
+<main id="main" class="wrap">
+  <section id="overview" aria-labelledby="h-overview">
+    <p id="stale" class="stale" role="alert" hidden></p>
+    <div class="ask">
+      <h1 id="h-overview">What backs Avant's tokens, and who takes the loss if it falls?</h1>
+      <div class="seg fams" role="radiogroup" aria-label="Product"></div>
+    </div>
+    <div class="answer">
+      <div class="answer-t">
+        <p id="verdict" class="verdict">Loading</p>
+        <p id="sentence" class="sentence"></p>
+        <p class="note">Contracts read through <time id="through">...</time>, end of day UTC. Avant's snapshot: <span id="snapdate">...</span>. Updated <span id="updated">...</span> UTC. Independent page, not affiliated with Avant. Not financial advice.</p>
+      </div>
+      <div id="ladder" class="now"></div>
+    </div>
+    <div id="kpis" class="kpis"></div>
+    <div class="two">
+      <ul id="findings" class="findings" aria-label="Findings"></ul>
+      <div id="products" class="card from-mixed drivers"></div>
+    </div>
+    <p class="note key"><span class="src src-onchain">Onchain</span> read from public contracts by this page. <span class="src src-reported">Reported by Avant</span> published by the team, shown with its own date. <span class="src src-llama">DefiLlama</span> third party. "Single source" means no independent second path exists.</p>
+  </section>
+
+  <div class="controls" role="group" aria-label="Product and chart range">
+    <div class="seg fams" role="radiogroup" aria-label="Product for all charts"></div>
+    <div class="seg" role="radiogroup" aria-label="Time range" id="range">
+      <button type="button" role="radio" data-v="7">7D</button><button type="button" role="radio" data-v="30">30D</button><button type="button" role="radio" data-v="90">90D</button><button type="button" role="radio" data-v="365">1Y</button><button type="button" role="radio" data-v="0">All</button>
+    </div>
+  </div>
+
+  <section id="tranches" class="sec" data-files="@" aria-labelledby="h-tranches">
+    <h2 id="h-tranches">Tranches</h2>
+    <p class="prose">Each product has three layers. The base token can be redeemed for its reserve asset. Staking it gives the senior token, which earns yield. The junior token earns more and takes losses earlier. The reserve fund comes before all of them.</p>
+    <div class="grid"><div data-chart="tranches"></div><div data-chart="buffer"></div><div data-chart="junior_price"></div><div data-chart="reserve"></div><div id="t-junior"></div></div>
+  </section>
+
+  <section id="stress" class="sec" data-files="@" aria-labelledby="h-stress">
+    <h2 id="h-stress">Stress table</h2>
+    <p class="prose">What if the strategies lost value? Both tables use the loss order in Avant's docs. They are arithmetic, not a forecast.</p>
+    <div id="t-stress-net"></div><div id="t-stress-gross"></div>
+    <p class="callout"><b>Assumptions.</b> The loss happens at once and debt does not change. The full reserve fund and the full junior value are available. Any net NAV above token supply is ignored. A loss larger than all token claims leaves a rest that falls on the lenders. No liquidation, slippage, extra support or withdrawal during the event is modelled. Avant's docs also mention support by governance as a plan; it is not counted.</p>
+  </section>
+
+  <section id="backing" class="sec" data-files="@" aria-labelledby="h-backing">
+    <h2 id="h-backing">Backing</h2>
+    <p class="prose">Gross assets and net NAV are very different numbers here. The strategies borrow to hold more assets, and lenders are repaid before token holders. Only net NAV backs the tokens.</p>
+    <div class="grid"><div id="t-backing" class="wide"></div><div id="t-archive" class="wide"></div></div>
+  </section>
+
+  <section id="check" class="sec" data-files="@" aria-labelledby="h-check">
+    <h2 id="h-check">Independent check</h2>
+    <p class="prose">Avant lists its strategy wallets in its docs. This page reads those wallets in Aave, Spark and Morpho and compares the result with the team's snapshot.</p>
+    <div class="grid"><div id="verified" class="wide"></div><div id="t-verify" class="wide"></div><div data-chart="w_assets"></div><div id="t-positions" class="wide"></div></div>
+  </section>
+
+  <section id="deployment" class="sec" data-files="@" aria-labelledby="h-deployment">
+    <h2 id="h-deployment">Where the money is deployed</h2>
+    <div class="grid"><div id="t-assets"></div><div id="t-debts"></div><div id="t-protocols"></div><div id="t-chains"></div></div>
+  </section>
+
+  <section id="yield" class="sec" data-files="@" aria-labelledby="h-yield">
+    <h2 id="h-yield">Yield</h2>
+    <p class="prose">The yield is the return on the assets held minus the cost of the money borrowed. Per Avant's docs, a 10% performance fee is taken, and junior holders get an extra 10% of the total yield on top of their own share.</p>
+    <div class="grid"><div data-chart="yield_senior"></div><div data-chart="weekly"></div><div data-chart="spread"></div></div>
+  </section>
+
+  <section id="tvl" class="sec" data-files="protocol,@" aria-labelledby="h-tvl">
+    <h2 id="h-tvl">TVL</h2>
+    <div class="grid"><div data-chart="tvl"></div><div data-chart="tvl_flow"></div><div data-chart="tokens"></div><div id="t-change" class="wide"></div></div>
+  </section>
+
+  <section id="flows" class="sec" data-files="@" aria-labelledby="h-flows">
+    <h2 id="h-flows">Flows</h2>
+    <div class="grid"><div data-chart="mints"></div><div data-chart="stakes"></div><div id="t-events" class="wide"></div></div>
+  </section>
+
+  <section id="exit" class="sec" data-files="@,peg" aria-labelledby="h-exit">
+    <h2 id="h-exit">Exit and peg</h2>
+    <div class="grid"><div id="t-exit" class="wide"></div><div data-chart="silo"></div><div data-chart="peg"></div><div data-chart="impact"></div></div>
+  </section>
+
+  <section id="use" class="sec" data-files="@,where" aria-labelledby="h-use">
+    <h2 id="h-use">Holders and use</h2>
+    <div class="grid"><div data-chart="holders"></div><div data-chart="top10"></div><div data-chart="where"></div><div data-chart="morpho"></div><div id="t-cross"></div></div>
+  </section>
+
+  <section id="fees" class="sec" data-files="@,fees" aria-labelledby="h-fees">
+    <h2 id="h-fees">Fees, all products</h2>
+    <div class="grid"><div data-chart="fees"></div><div id="t-months" class="wide"></div></div>
+  </section>
+
+  <section id="control" class="sec" data-files="@,control" aria-labelledby="h-control">
+    <h2 id="h-control">Contracts and control</h2>
+    <div class="grid">
+      <div class="card from-onchain wide"><h3>Who can change things <span class="src src-onchain">Onchain</span></h3><ul id="control-facts" class="facts"></ul></div>
+      <div id="t-control" class="wide"></div>
+      <div class="card from-reported wide"><h3>Audits and documents <span class="src src-reported">Reported by Avant</span></h3>
+        <ul class="facts">
+          <li>Smart contract reports on Avant's docs: Dedaub (June 2024), Omniscia (avUSD system, July 2024; minting v2, March 2025; bridge, April 2025), Riley and Cyfrin (junior contracts, August 2025), Cyfrin (request manager v2, June 2026). Trail of Bits does ongoing operational security reviews, whose results are private. Listed on the <a href="https://docs.avant.capital/security/contract-and-opsec-audits" target="_blank" rel="noopener">audits page</a>, checked December 24, 2026. This page did not review the reports. An audit does not prove that code is free of errors.</li>
+          <li>Loss order: <a href="https://docs.avant.capital/security/fund-protection-layers" target="_blank" rel="noopener">fund protection layers</a>. Addresses: <a href="https://docs.avant.capital/security/contract-addresses" target="_blank" rel="noopener">contracts</a>, <a href="https://docs.avant.capital/security/reserve-fund" target="_blank" rel="noopener">reserve fund</a>, <a href="https://docs.avant.capital/yield-strategies-and-revenue/strategy-addresses" target="_blank" rel="noopener">strategy wallets</a>. Checked December 23, 2026.</li>
+        </ul></div>
+    </div>
+  </section>
+
+  <section id="method" class="sec" aria-labelledby="h-method">
+    <h2 id="h-method">Methodology and data checks</h2>
+    <div class="prose">
+      <p>A job runs once a day. It reads the contracts at the last block before midnight UTC, rebuilds every token from its event logs, compares the results with a second path, and publishes only if every required check passes. If one fails, the page keeps the last good data and says so. The unfinished day is always left out. Each chart has its own method note with the exact formula.</p>
+      <h3>How it is measured</h3>
+      <ul>
+        <li><b>Supply.</b> Each token is counted once, on its native chain. The contract's supply must equal all mints minus all burns, on every day since launch. Bridged copies must match the tokens locked at home.</li>
+        <li><b>Senior.</b> The vault rate is totalAssets / totalSupply. New rewards unlock over 8 hours, and totalAssets leaves out the part still locked.</li>
+        <li><b>Junior.</b> Junior value is token supply times the price in Avant's PriceStorage contract. It is never assumed to be $1.</li>
+        <li><b>First-loss cushion.</b> (Reserve fund + junior value) / base token supply. For the gross version: the same layers on the snapshot date / reported gross assets.</li>
+        <li><b>Backing.</b> Gross assets, debt, net NAV and exposures come from Avant's API. The team publishes a snapshot now and then, so the page always shows its date.</li>
+        <li><b>Independent check.</b> Published wallets are read in Aave, Spark and Morpho at the end of the snapshot day. Lending markets price the positions.</li>
+      </ul>
+      <h3>Known gaps</h3>
+      <ul>
+        <li>Positions in Curvance, Dolomite, Jupiter, Kamino, Maple, on Stacks, Solana and Movement, and funds in transit are not read here. Aave deposits that are not switched on as collateral are missed too. All of these stay unconfirmed.</li>
+        <li>Pending redemptions of base tokens are requested offchain and cannot be seen.</li>
+        <li>savUSD has no liquid market, so no market price is shown for it.</li>
+        <li>The junior price and the Curve price have one source each. DefiLlama's fees leave out the yield of junior tokens and avkBTC.</li>
+        <li>avUSD is valued at $1 for TVL. That is an accounting value.</li>
+        <li>The snapshot archive, the wallet readings and the split by chain start in 2026. Earlier history is not filled in.</li>
+        <li>Avant's docs say its wallets use MPC. That is not visible onchain.</li>
+        <li>An address is not a person. Wallets are labelled only where Avant's docs list them.</li>
+      </ul>
+      <p>Code and data: <a href="https://github.com/Ali3N110/avant-protocol-dashboard">github.com/Ali3N110/avant-protocol-dashboard</a>. Decisions made while building: <a href="https://github.com/Ali3N110/avant-protocol-dashboard/blob/main/docs/DECISIONS.md">docs/DECISIONS.md</a>. Built by <a href="https://x.com/0x_Ali3N">Ali3N</a>.</p>
+    </div>
+    <div id="checks"></div>
+  </section>
+</main>
+<footer class="wrap foot">Independent dashboard, not affiliated with Avant. Not financial advice. Sources: Avant contracts on Avalanche, Ethereum and Ink, lending markets on seven chains, Avant's metrics API and docs, DefiLlama.</footer>
+<script src="assets/uPlot.iife.min.js" defer></script>
+<script src="assets/charts.js?v=1" defer></script>
+<script src="assets/app.js?v=1" defer></script>
+</body>
+</html>
