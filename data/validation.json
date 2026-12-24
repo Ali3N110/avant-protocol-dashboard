@@ -1,8 +1,8 @@
 {
  "last_complete_day": "2026-12-23",
  "summary": {
-  "pass": 107,
-  "warn": 8,
+  "pass": 106,
+  "warn": 9,
   "fail": 0
  },
  "checks": [
@@ -11,6 +11,36 @@
    "name": "Every Avant token uses 18 decimals",
    "status": "pass",
    "detail": ""
+  },
+  {
+   "id": "supply_avkBTC",
+   "name": "avkBTC: contract supply equals all mints minus all burns, every day",
+   "status": "pass",
+   "detail": "136 days checked, 0 differ []"
+  },
+  {
+   "id": "supply_savkBTC",
+   "name": "savkBTC: contract supply equals all mints minus all burns, every day",
+   "status": "pass",
+   "detail": "136 days checked, 0 differ []"
+  },
+  {
+   "id": "supply_avkBTCx",
+   "name": "avkBTCx: contract supply equals all mints minus all burns, every day",
+   "status": "pass",
+   "detail": "136 days checked, 0 differ []"
+  },
+  {
+   "id": "vault_avkBTC",
+   "name": "savkBTC: totalAssets equals the avkBTC in the vault minus unvested rewards, every day",
+   "status": "pass",
+   "detail": "136 days, 0 differ []"
+  },
+  {
+   "id": "balances_ink",
+   "name": "Ink: rebuilt balances of the largest holders equal balanceOf",
+   "status": "pass",
+   "detail": "avkBTC 23 checked, 0 differ, savkBTC 193 checked, 0 differ, avkBTCx 30 checked, 0 differ"
   },
   {
    "id": "supply_avETH",
@@ -95,36 +125,6 @@
    "name": "Avalanche: rebuilt balances of the largest holders equal balanceOf",
    "status": "pass",
    "detail": "avUSD 250 checked, 0 differ, savUSD 250 checked, 0 differ, avUSDx 204 checked, 0 differ, avBTC 77 checked, 0 differ, savBTC 110 checked, 0 differ, avBTCx 56 checked, 0 differ"
-  },
-  {
-   "id": "supply_avkBTC",
-   "name": "avkBTC: contract supply equals all mints minus all burns, every day",
-   "status": "pass",
-   "detail": "136 days checked, 0 differ []"
-  },
-  {
-   "id": "supply_savkBTC",
-   "name": "savkBTC: contract supply equals all mints minus all burns, every day",
-   "status": "pass",
-   "detail": "136 days checked, 0 differ []"
-  },
-  {
-   "id": "supply_avkBTCx",
-   "name": "avkBTCx: contract supply equals all mints minus all burns, every day",
-   "status": "pass",
-   "detail": "136 days checked, 0 differ []"
-  },
-  {
-   "id": "vault_avkBTC",
-   "name": "savkBTC: totalAssets equals the avkBTC in the vault minus unvested rewards, every day",
-   "status": "pass",
-   "detail": "136 days, 0 differ []"
-  },
-  {
-   "id": "balances_ink",
-   "name": "Ink: rebuilt balances of the largest holders equal balanceOf",
-   "status": "pass",
-   "detail": "avkBTC 23 checked, 0 differ, savkBTC 193 checked, 0 differ, avkBTCx 30 checked, 0 differ"
   },
   {
    "id": "days_avUSD",
@@ -505,36 +505,36 @@
    "id": "tvl_avant",
    "name": "Total TVL now: contracts and Avant's own TVL figure",
    "status": "pass",
-   "a": 125264990.428,
-   "b": 125226332.8858,
-   "diff_pct": 0.0309,
+   "a": 125862974.5956,
+   "b": 125882326.8873,
+   "diff_pct": 0.0154,
    "tolerance_pct": 3
   },
   {
    "id": "tvl_llama_avalanche",
    "name": "Avalanche TVL now: contracts and DefiLlama",
    "status": "pass",
-   "a": 90948807.4152,
-   "b": 90861746.0,
-   "diff_pct": 0.0957,
+   "a": 91005285.4948,
+   "b": 90904475.0,
+   "diff_pct": 0.1108,
    "tolerance_pct": 5
   },
   {
    "id": "tvl_llama_ethereum",
    "name": "Ethereum TVL now: contracts and DefiLlama",
    "status": "pass",
-   "a": 23370533.0434,
-   "b": 22985065.0,
-   "diff_pct": 1.6494,
+   "a": 23623849.6653,
+   "b": 23435796.0,
+   "diff_pct": 0.796,
    "tolerance_pct": 5
   },
   {
    "id": "tvl_llama_ink",
    "name": "Ink TVL now: contracts and DefiLlama",
    "status": "pass",
-   "a": 10945649.9694,
-   "b": 10885143.0,
-   "diff_pct": 0.5528,
+   "a": 11233839.4354,
+   "b": 11063786.0,
+   "diff_pct": 1.5138,
    "tolerance_pct": 5
   },
   {
@@ -747,8 +747,8 @@
    "name": "avUSD: holders rebuilt from events and the explorer's current count",
    "status": "pass",
    "a": 1130,
-   "b": 1129,
-   "diff_pct": 0.0885,
+   "b": 1130,
+   "diff_pct": 0.0,
    "tolerance_pct": 3
   },
   {
@@ -756,8 +756,8 @@
    "name": "savUSD: holders rebuilt from events and the explorer's current count",
    "status": "pass",
    "a": 727,
-   "b": 725,
-   "diff_pct": 0.2751,
+   "b": 723,
+   "diff_pct": 0.5502,
    "tolerance_pct": 3
   },
   {
@@ -765,8 +765,8 @@
    "name": "avUSDx: holders rebuilt from events and the explorer's current count",
    "status": "pass",
    "a": 204,
-   "b": 204,
-   "diff_pct": 0.0,
+   "b": 203,
+   "diff_pct": 0.4902,
    "tolerance_pct": 3
   },
   {
@@ -810,8 +810,8 @@
    "name": "savETH: holders rebuilt from events and the explorer's current count",
    "status": "pass",
    "a": 74,
-   "b": 74,
-   "diff_pct": 0.0,
+   "b": 73,
+   "diff_pct": 1.3514,
    "tolerance_pct": 3
   },
   {
@@ -826,10 +826,10 @@
   {
    "id": "holders_avkBTC",
    "name": "avkBTC: holders rebuilt from events and the explorer's current count",
-   "status": "pass",
+   "status": "warn",
    "a": 23,
-   "b": 23,
-   "diff_pct": 0.0,
+   "b": 24,
+   "diff_pct": 4.1667,
    "tolerance_pct": 3
   },
   {
