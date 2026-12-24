@@ -1,0 +1,142 @@
+{
+ "as_of": "2026-12-22T23:59:59Z",
+ "nav": 10769358.56303114,
+ "assets": 17115972.91459124,
+ "debt": 6346615.16349501,
+ "assets_to_debt_pct": 269.6866356895297,
+ "breakdown": [
+  {
+   "category": "BTC & Derivatives",
+   "name": "kBTC",
+   "value": 10769073.84,
+   "chains": {
+    "Ethereum": 10765676.57,
+    "Ink": 3397.27
+   }
+  },
+  {
+   "category": "Other",
+   "name": "GHO",
+   "value": 102.78,
+   "chains": {
+    "Unknown": 102.78
+   }
+  },
+  {
+   "category": "Other",
+   "name": "MON",
+   "value": 32.41,
+   "chains": {
+    "Monad": 32.41
+   }
+  },
+  {
+   "category": "Stablecoins",
+   "name": "cAUSD",
+   "value": 3339310.64,
+   "chains": {
+    "Monad": 3339310.64
+   }
+  },
+  {
+   "category": "Stablecoins",
+   "name": "savUSD",
+   "value": 2713571.2,
+   "chains": {
+    "Avalanche": 2713571.2
+   }
+  },
+  {
+   "category": "Stablecoins",
+   "name": "USDC",
+   "value": 293811.6,
+   "chains": {
+    "Base": 293802.44,
+    "Ethereum": 9.16
+   }
+  },
+  {
+   "category": "Stablecoins",
+   "name": "avUSD",
+   "value": 2.28,
+   "chains": {
+    "Monad": 2.28
+   }
+  },
+  {
+   "category": "Stablecoins",
+   "name": "RLUSD",
+   "value": -6346615.16,
+   "chains": {
+    "Ethereum": -6346615.16
+   }
+  },
+  {
+   "category": "ETH & Derivatives",
+   "name": "ETH",
+   "value": 57.28,
+   "chains": {
+    "Ethereum": 25.76,
+    "Base": 22.48,
+    "Ink": 9.04
+   }
+  },
+  {
+   "category": "AVAX & Derivatives",
+   "name": "AVAX",
+   "value": 10.88,
+   "chains": {
+    "Avalanche": 10.88
+   }
+  }
+ ],
+ "location": [
+  {
+   "category": "Protocol Deployments",
+   "name": "Aave",
+   "value": 3706263.09,
+   "chains": {
+    "Ethereum": 3706263.09
+   }
+  },
+  {
+   "category": "Protocol Deployments",
+   "name": "Curvance",
+   "value": 3339310.64,
+   "chains": {
+    "Monad": 3339310.64
+   }
+  },
+  {
+   "category": "Protocol Deployments",
+   "name": "Avant",
+   "value": 2713571.2,
+   "chains": {
+    "Avalanche": 2713571.2
+   }
+  },
+  {
+   "category": "Protocol Deployments",
+   "name": "Morpho",
+   "value": 1006598.88,
+   "chains": {
+    "Ethereum": 712798.32,
+    "Base": 293800.57
+   }
+  },
+  {
+   "category": "Protocol Deployments",
+   "name": "Merkl",
+   "value": 1.88,
+   "chains": {
+    "Base": 1.88
+   }
+  },
+  {
+   "category": "Pending Deployment",
+   "name": "Pending Deployment",
+   "value": 3612.87,
+   "chains": {}
+  }
+ ]
+}
