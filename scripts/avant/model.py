@@ -63,6 +63,19 @@ def growth(s, days, end=None):
     return at(end) if end else {d: at(d) for d in s if at(d) is not None}
 
 
+def released_yield(reward, unvested, senior, end, days=30):
+    """Simple annualized yield from the rewards released to stakers, in percent.
+    A reward paid into the vault is released over the next hours, so a day's release is what was paid in plus what was still
+    locked the evening before, minus what is still locked now. Each release is divided by the vault assets of the evening before.
+    Counting a reward on the day it is paid goes wrong when a large stake arrives between the payment and the release."""
+    t = 0.0
+    for d in S.day_range(S.add_days(end, 1 - days), end):
+        p = S.add_days(d, -1)
+        if senior.get(p):
+            t += (reward.get(d, 0) + unvested.get(p, 0) - unvested.get(d, 0)) / senior[p]
+    return t * 365 / days * 100
+
+
 def weekly_yields(reported, rate, jprice, last):
     """Avant's weekly figures next to the same week recomputed onchain. Senior: the 7 days that start on the epoch date.
     Junior: the 7 days that end on the epoch date, because junior yield is paid once at the end of the week."""

@@ -38,12 +38,13 @@ Choices made while building this dashboard, December 23 and 24, 2026. Each one s
 20. **Pending base redemptions: dropped.** They are signed offchain.
 21. **What DefiLlama's fees mean.** They equal the rewards paid into the senior vaults / 0.9, so they include Avant's 10% fee and leave out junior yield. This is checked on every run. avkBTC is not covered yet.
 22. **Holder counts cover native chains only.**
+23. **The yield check counts rewards when they are released, not when they are paid in.** On December 26, 2026 one wallet staked 191.25 avkBTC, which took the vault from 24.8 to 216.0 avkBTC. A larger reward was paid in on the same day and was still locked at midnight. The first version of the check divided that whole reward by the vault size of the day before and stopped the update, although the published yield was right. The limit is still 8%. Run over the full history, the new version goes over it only while the 30 days still include a vault's first real deposits.
 
 ## Control
 
-23. **"One address owns every contract" is stated because it was read.** The same address answers `owner()` on every listed contract on three chains, and it has no code. Avant's docs mention MPC wallets. That is quoted as the team's statement, because it cannot be seen onchain.
+24. **"One address owns every contract" is stated because it was read.** The same address answers `owner()` on every listed contract on three chains, and it has no code. Avant's docs mention MPC wallets. That is quoted as the team's statement, because it cannot be seen onchain.
 
 ## Running it
 
-24. **Several keyless RPC nodes per chain.** The public Avalanche node limits heavy use. Requests are spaced and move to another node on errors.
-25. **Two runs a day.** The second commits nothing if the first one worked.
+25. **Several keyless RPC nodes per chain.** The public Avalanche node limits heavy use. Requests are spaced and move to another node on errors.
+26. **Two runs a day.** The second commits nothing if the first one worked.

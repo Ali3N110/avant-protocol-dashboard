@@ -205,9 +205,9 @@ def validate(rep, caches, fams, px, last, ext, live, snaps, tvl):
         rep.require(f"parts_{f}", f"{f}: vault, cooldown and the rest add up to the supply without a negative part, every day", not neg, str(neg[-3:]))
         over = [d for d, v in s["junior"].items() if v > s["supply"][d]]
         rep.require(f"junior_{f}", f"{f}: the junior claim is never larger than the whole supply (last 90 days)", not any(d in over for d in first90), str(over[-3:]))
-        est = {d: sum(s["reward"].get(x, 0) / s["senior"][S.add_days(x, -1)] for x in S.day_range(S.add_days(d, -29), d) if s["senior"].get(S.add_days(x, -1))) * 365 / 30 * 100 for d in (last,)}
+        est = M.released_yield(s["reward"], s["unvested"], s["senior"], last)
         simple = (s["rate"][last] / s["rate"][S.add_days(last, -30)] - 1) * 365 / 30 * 100
-        rep.reconcile(f"yield_{f}", f"{c_name(f, 1)}: 30-day yield from the vault rate and from the rewards paid in", round(simple, 4), round(est[last], 4), 8)
+        rep.reconcile(f"yield_{f}", f"{c_name(f, 1)}: 30-day yield from the vault rate and from the rewards released to stakers", round(simple, 4), round(est, 4), 8)
     bridge_checks(rep, caches, last, ext)
     live_tvl = {f: live[f]["supply"] * live["px"][K.FAMS[f]["unit"]] for f in FKEYS}
     by_chain = {}

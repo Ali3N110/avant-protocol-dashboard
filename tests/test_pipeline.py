@@ -96,6 +96,21 @@ class Yields(unittest.TestCase):
         self.assertAlmostEqual(M.growth(s, 7, "2026-01-08"), (1.002 ** (365 / 7) - 1) * 100)
         self.assertIsNone(M.growth(s, 7, "2026-01-01"))
 
+    def test_reward_counts_when_released(self):
+        # a vault of 25 grows to 216 on the last day, just after a large reward is paid in that is still locked at midnight
+        days = S.day_range("2026-01-01", "2026-01-31")
+        last = days[-1]
+        reward = {d: 0.0015 for d in days}
+        unvested = {d: 0.0015 for d in days}
+        senior = {d: 25.0 for d in days}
+        plain = 0.0015 / 25 * 365 * 100
+        self.assertAlmostEqual(M.released_yield(reward, unvested, senior, last), plain)
+        reward[last] = unvested[last] = 0.0135
+        senior[last] = 216.0
+        self.assertAlmostEqual(M.released_yield(reward, unvested, senior, last), plain)
+        reward[days[10]] += 0.01                               # a reward that never reaches the rate must still show up
+        self.assertGreater(M.released_yield(reward, unvested, senior, last), plain * 1.08)
+
     def test_week_alignment(self):
         days = S.day_range("2026-01-01", "2026-01-31")
         rate = {d: 1 + 0.001 * i for i, d in enumerate(days)}

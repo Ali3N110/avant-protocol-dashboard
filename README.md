@@ -62,7 +62,7 @@ The run fails, and the last good data stays live, if any of these does not hold:
 - balances of the 250 largest holders of each token, rebuilt from events, equal `balanceOf`, exactly
 - vault totalAssets equals the tokens in the vault minus unvested rewards, exactly
 - tokens locked for bridging match the bridged supply on the other chains
-- 30-day yield from the vault rate matches the rewards paid in, within 8%
+- 30-day yield from the vault rate matches the rewards released to stakers (paid in, less what is still unvested), within 8%
 - total TVL is within 3% of Avant's own figure, and each chain within 5% of DefiLlama
 - 30-day fees match the senior rewards before Avant's 10% fee within 5%
 - BTC and ETH prices match a second source within 1.5%
