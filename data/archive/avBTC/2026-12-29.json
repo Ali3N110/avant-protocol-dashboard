@@ -1,0 +1,239 @@
+{
+ "as_of": "2026-12-29T23:59:59Z",
+ "nav": 2114110.302917213,
+ "assets": 3278650.037115463,
+ "debt": 1164540.889908532,
+ "assets_to_debt_pct": 281.5401387385359,
+ "breakdown": [
+  {
+   "category": "BTC & Derivatives",
+   "name": "BTC",
+   "value": 2139706.5,
+   "chains": {
+    "Stacks": 2139706.5
+   }
+  },
+  {
+   "category": "BTC & Derivatives",
+   "name": "BTC.b",
+   "value": 2257.77,
+   "chains": {
+    "Avalanche": 2257.77
+   }
+  },
+  {
+   "category": "Other",
+   "name": "xSILO",
+   "value": 290.72,
+   "chains": {
+    "Avalanche": 290.72
+   }
+  },
+  {
+   "category": "Other",
+   "name": "STX",
+   "value": 56.1,
+   "chains": {
+    "Stacks": 56.1
+   }
+  },
+  {
+   "category": "Other",
+   "name": "cWMON",
+   "value": 52.59,
+   "chains": {
+    "Monad": 52.59
+   }
+  },
+  {
+   "category": "Other",
+   "name": "BNB",
+   "value": 20.76,
+   "chains": {
+    "Bsc": 20.76
+   }
+  },
+  {
+   "category": "Other",
+   "name": "MON",
+   "value": 6.1,
+   "chains": {
+    "Monad": 6.1
+   }
+  },
+  {
+   "category": "Other",
+   "name": "SILO",
+   "value": 3.35,
+   "chains": {
+    "Avalanche": 3.35
+   }
+  },
+  {
+   "category": "ETH & Derivatives",
+   "name": "ETH",
+   "value": 381.6,
+   "chains": {
+    "Ethereum": 319.29,
+    "Arbitrum": 36.09,
+    "Base": 14.06,
+    "Megaeth": 12.16
+   }
+  },
+  {
+   "category": "AVAX & Derivatives",
+   "name": "AVAX",
+   "value": 47.42,
+   "chains": {
+    "Avalanche": 47.42
+   }
+  },
+  {
+   "category": "AVAX & Derivatives",
+   "name": "SAVAX",
+   "value": 1.34,
+   "chains": {
+    "Avalanche": 1.34
+   }
+  },
+  {
+   "category": "Stablecoins",
+   "name": "savUSD",
+   "value": 1009841.67,
+   "chains": {
+    "Avalanche": 825711.68,
+    "Ethereum": 184129.99
+   }
+  },
+  {
+   "category": "Stablecoins",
+   "name": "RLUSD",
+   "value": 100055.41,
+   "chains": {
+    "Ethereum": 100055.41
+   }
+  },
+  {
+   "category": "Stablecoins",
+   "name": "USDC",
+   "value": 20704.69,
+   "chains": {
+    "Avalanche": 20704.69
+   }
+  },
+  {
+   "category": "Stablecoins",
+   "name": "frxUSD",
+   "value": 5144.43,
+   "chains": {
+    "Ethereum": 5144.43
+   }
+  },
+  {
+   "category": "Stablecoins",
+   "name": "DAI.e",
+   "value": 48.53,
+   "chains": {
+    "Avalanche": 48.53
+   }
+  },
+  {
+   "category": "Stablecoins",
+   "name": "AUSD",
+   "value": 24.36,
+   "chains": {
+    "Monad": 24.36
+   }
+  },
+  {
+   "category": "Stablecoins",
+   "name": "USDT0",
+   "value": 4.24,
+   "chains": {
+    "Megaeth": 4.24
+   }
+  },
+  {
+   "category": "Stablecoins",
+   "name": "avUSD",
+   "value": 2.46,
+   "chains": {
+    "Avalanche": 2.46
+   }
+  },
+  {
+   "category": "Stablecoins",
+   "name": "USDT",
+   "value": -90359.59,
+   "chains": {
+    "Ethereum": -90359.59
+   }
+  },
+  {
+   "category": "Stablecoins",
+   "name": "USDC",
+   "value": -1074181.3,
+   "chains": {
+    "Stacks": -1074181.3
+   }
+  }
+ ],
+ "location": [
+  {
+   "category": "Protocol Deployments",
+   "name": "Zest",
+   "value": 1086229.89,
+   "chains": {
+    "Stacks": 1065525.2,
+    "Avalanche": 20704.69
+   }
+  },
+  {
+   "category": "Protocol Deployments",
+   "name": "Avant",
+   "value": 825711.68,
+   "chains": {
+    "Avalanche": 825711.68
+   }
+  },
+  {
+   "category": "Protocol Deployments",
+   "name": "Aave",
+   "value": 100004.41,
+   "chains": {
+    "Ethereum": 100003.06,
+    "Avalanche": 1.34
+   }
+  },
+  {
+   "category": "Protocol Deployments",
+   "name": "Morpho",
+   "value": 98914.82,
+   "chains": {
+    "Ethereum": 98914.82
+   }
+  },
+  {
+   "category": "Protocol Deployments",
+   "name": "Silo",
+   "value": 296.53,
+   "chains": {
+    "Avalanche": 296.53
+   }
+  },
+  {
+   "category": "Protocol Deployments",
+   "name": "Curvance",
+   "value": 52.59,
+   "chains": {
+    "Monad": 52.59
+   }
+  },
+  {
+   "category": "Pending Deployment",
+   "name": "Pending Deployment",
+   "value": 2900.22,
+   "chains": {}
+  }
+ ]
+}

@@ -1,0 +1,404 @@
+{
+ "as_of": "2026-12-29T23:59:59Z",
+ "nav": 23611024.19124899,
+ "assets": 50729929.26696007,
+ "debt": 27118906.98727802,
+ "assets_to_debt_pct": 187.0648005495148,
+ "breakdown": [
+  {
+   "category": "ETH & Derivatives",
+   "name": "wstETH",
+   "value": 9332200.47,
+   "chains": {
+    "Ethereum": 9332191.95,
+    "Monad": 8.52
+   }
+  },
+  {
+   "category": "ETH & Derivatives",
+   "name": "weETH",
+   "value": 9115292.3,
+   "chains": {
+    "Ethereum": 8432588.12,
+    "Stable": 682704.17
+   }
+  },
+  {
+   "category": "ETH & Derivatives",
+   "name": "WETH",
+   "value": 5086982.2,
+   "chains": {
+    "Ethereum": 5086982.2
+   }
+  },
+  {
+   "category": "ETH & Derivatives",
+   "name": "ETH",
+   "value": 64024.59,
+   "chains": {
+    "Ethereum": 63896.72,
+    "Katana": 49.19,
+    "Base": 46.5,
+    "Megaeth": 15.35,
+    "Arbitrum": 9.17,
+    "Optimism": 7.66
+   }
+  },
+  {
+   "category": "ETH & Derivatives",
+   "name": "WETH.e",
+   "value": 4.03,
+   "chains": {
+    "Avalanche": 4.03
+   }
+  },
+  {
+   "category": "Stablecoins",
+   "name": "savUSD",
+   "value": 25520964.37,
+   "chains": {
+    "Ethereum": 12924697.66,
+    "Avalanche": 7037881.35,
+    "Berachain": 3684349.09,
+    "Base": 1874036.28
+   }
+  },
+  {
+   "category": "Stablecoins",
+   "name": "hyAUSD",
+   "value": 1056640.65,
+   "chains": {
+    "Monad": 1056640.65
+   }
+  },
+  {
+   "category": "Stablecoins",
+   "name": "RLUSD",
+   "value": 400122.83,
+   "chains": {
+    "Ethereum": 400122.83
+   }
+  },
+  {
+   "category": "Stablecoins",
+   "name": "gtusdgp",
+   "value": 150304.21,
+   "chains": {
+    "Arbitrum": 150304.21
+   }
+  },
+  {
+   "category": "Stablecoins",
+   "name": "USDG",
+   "value": 1562.32,
+   "chains": {
+    "Ethereum": 1562.32
+   }
+  },
+  {
+   "category": "Stablecoins",
+   "name": "USDC",
+   "value": 273.11,
+   "chains": {
+    "Ethereum": 268.14,
+    "Movement": 4.97
+   }
+  },
+  {
+   "category": "Stablecoins",
+   "name": "USDT",
+   "value": 56.38,
+   "chains": {
+    "Ethereum": 51.39,
+    "Katana": 4.99
+   }
+  },
+  {
+   "category": "Stablecoins",
+   "name": "USDt",
+   "value": 33.87,
+   "chains": {
+    "Avalanche": 33.87
+   }
+  },
+  {
+   "category": "Stablecoins",
+   "name": "avUSD",
+   "value": 20.67,
+   "chains": {
+    "Movement": 20.67
+   }
+  },
+  {
+   "category": "Stablecoins",
+   "name": "USDT0",
+   "value": 7.18,
+   "chains": {
+    "Stable": 7.18
+   }
+  },
+  {
+   "category": "Stablecoins",
+   "name": "USD0",
+   "value": 2.5,
+   "chains": {
+    "Berachain": 2.5
+   }
+  },
+  {
+   "category": "Stablecoins",
+   "name": "LUSD",
+   "value": -38545.33,
+   "chains": {
+    "Ethereum": -38545.33
+   }
+  },
+  {
+   "category": "Stablecoins",
+   "name": "USDT",
+   "value": -44983.77,
+   "chains": {
+    "Ethereum": -44983.77
+   }
+  },
+  {
+   "category": "Stablecoins",
+   "name": "PYUSD",
+   "value": -400011.72,
+   "chains": {
+    "Stable": -400011.72
+   }
+  },
+  {
+   "category": "Stablecoins",
+   "name": "USDC.e",
+   "value": -1215189.7,
+   "chains": {
+    "Berachain": -1215189.7
+   }
+  },
+  {
+   "category": "Stablecoins",
+   "name": "USDG",
+   "value": -11553180.01,
+   "chains": {
+    "Ethereum": -11553180.01
+   }
+  },
+  {
+   "category": "Stablecoins",
+   "name": "USDC",
+   "value": -12535845.84,
+   "chains": {
+    "Ethereum": -11288217.5,
+    "Base": -1247628.34
+   }
+  },
+  {
+   "category": "AVAX & Derivatives",
+   "name": "sAVAX",
+   "value": 57.71,
+   "chains": {
+    "Avalanche": 57.71
+   }
+  },
+  {
+   "category": "AVAX & Derivatives",
+   "name": "WAVAX",
+   "value": 54.17,
+   "chains": {
+    "Avalanche": 54.17
+   }
+  },
+  {
+   "category": "AVAX & Derivatives",
+   "name": "AVAX",
+   "value": 29.27,
+   "chains": {
+    "Avalanche": 29.27
+   }
+  },
+  {
+   "category": "AVAX & Derivatives",
+   "name": "SAVAX",
+   "value": 6.7,
+   "chains": {
+    "Avalanche": 6.7
+   }
+  },
+  {
+   "category": "Other",
+   "name": "cWMON",
+   "value": 981.65,
+   "chains": {
+    "Monad": 981.65
+   }
+  },
+  {
+   "category": "Other",
+   "name": "BERA",
+   "value": 160.2,
+   "chains": {
+    "Berachain": 160.2
+   }
+  },
+  {
+   "category": "Other",
+   "name": "MORPHO",
+   "value": 53.05,
+   "chains": {
+    "Katana": 51.2,
+    "Ethereum": 1.85
+   }
+  },
+  {
+   "category": "Other",
+   "name": "KAT",
+   "value": 25.59,
+   "chains": {
+    "Katana": 25.59
+   }
+  },
+  {
+   "category": "Other",
+   "name": "MON",
+   "value": 25.2,
+   "chains": {
+    "Monad": 25.2
+   }
+  },
+  {
+   "category": "Other",
+   "name": "ARB",
+   "value": 18.93,
+   "chains": {
+    "Arbitrum": 18.93
+   }
+  },
+  {
+   "category": "Other",
+   "name": "SEI",
+   "value": 12.16,
+   "chains": {
+    "Sei": 12.16
+   }
+  },
+  {
+   "category": "Other",
+   "name": "WFRAX",
+   "value": 6.49,
+   "chains": {
+    "Ethereum": 6.49
+   }
+  },
+  {
+   "category": "Other",
+   "name": "CVX",
+   "value": 3.28,
+   "chains": {
+    "Ethereum": 3.28
+   }
+  },
+  {
+   "category": "Other",
+   "name": "MOVE",
+   "value": 3.2,
+   "chains": {
+    "Movement": 3.2
+   }
+  },
+  {
+   "category": "Other",
+   "name": "HONEY",
+   "value": -1331150.62,
+   "chains": {
+    "Berachain": -1331150.62
+   }
+  }
+ ],
+ "location": [
+  {
+   "category": "Protocol Deployments",
+   "name": "Aave",
+   "value": 9804340.7,
+   "chains": {
+    "Ethereum": 9804334.0,
+    "Avalanche": 6.7
+   }
+  },
+  {
+   "category": "Protocol Deployments",
+   "name": "Avant",
+   "value": 7037881.35,
+   "chains": {
+    "Avalanche": 7037881.35
+   }
+  },
+  {
+   "category": "Protocol Deployments",
+   "name": "Morpho",
+   "value": 5155881.27,
+   "chains": {
+    "Ethereum": 3461824.73,
+    "Berachain": 634651.94,
+    "Base": 626407.94,
+    "Stable": 282692.45,
+    "Arbitrum": 150304.21
+   }
+  },
+  {
+   "category": "Protocol Deployments",
+   "name": "Curvance",
+   "value": 1057622.3,
+   "chains": {
+    "Monad": 1057622.3
+   }
+  },
+  {
+   "category": "Protocol Deployments",
+   "name": "Dolomite",
+   "value": 503356.82,
+   "chains": {
+    "Berachain": 503356.82
+   }
+  },
+  {
+   "category": "Protocol Deployments",
+   "name": "Liquity",
+   "value": 22864.56,
+   "chains": {
+    "Ethereum": 22864.56
+   }
+  },
+  {
+   "category": "Protocol Deployments",
+   "name": "Benqi",
+   "value": 57.71,
+   "chains": {
+    "Avalanche": 57.71
+   }
+  },
+  {
+   "category": "Protocol Deployments",
+   "name": "Hocket",
+   "value": 20.67,
+   "chains": {
+    "Movement": 20.67
+   }
+  },
+  {
+   "category": "Protocol Deployments",
+   "name": "Merkl",
+   "value": 2.67,
+   "chains": {
+    "Arbitrum": 2.67
+   }
+  },
+  {
+   "category": "Pending Deployment",
+   "name": "Pending Deployment",
+   "value": 28995.94,
+   "chains": {}
+  }
+ ]
+}
