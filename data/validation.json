@@ -1,5 +1,5 @@
 {
- "last_complete_day": "2026-12-31",
+ "last_complete_day": "2027-01-01",
  "summary": {
   "pass": 108,
   "warn": 7,
@@ -16,115 +16,115 @@
    "id": "supply_avETH",
    "name": "avETH: contract supply equals all mints minus all burns, every day",
    "status": "pass",
-   "detail": "507 days checked, 0 differ []"
+   "detail": "508 days checked, 0 differ []"
   },
   {
    "id": "supply_savETH",
    "name": "savETH: contract supply equals all mints minus all burns, every day",
    "status": "pass",
-   "detail": "507 days checked, 0 differ []"
+   "detail": "508 days checked, 0 differ []"
   },
   {
    "id": "supply_avETHx",
    "name": "avETHx: contract supply equals all mints minus all burns, every day",
    "status": "pass",
-   "detail": "507 days checked, 0 differ []"
+   "detail": "508 days checked, 0 differ []"
   },
   {
    "id": "vault_avETH",
    "name": "savETH: totalAssets equals the avETH in the vault minus unvested rewards, every day",
    "status": "pass",
-   "detail": "507 days, 0 differ []"
+   "detail": "508 days, 0 differ []"
   },
   {
    "id": "balances_eth",
    "name": "Ethereum: rebuilt balances of the largest holders equal balanceOf",
    "status": "pass",
-   "detail": "avETH 34 checked, 0 differ, savETH 70 checked, 0 differ, avETHx 56 checked, 0 differ"
+   "detail": "avETH 33 checked, 0 differ, savETH 70 checked, 0 differ, avETHx 56 checked, 0 differ"
   },
   {
    "id": "supply_avUSD",
    "name": "avUSD: contract supply equals all mints minus all burns, every day",
    "status": "pass",
-   "detail": "777 days checked, 0 differ []"
+   "detail": "778 days checked, 0 differ []"
   },
   {
    "id": "supply_savUSD",
    "name": "savUSD: contract supply equals all mints minus all burns, every day",
    "status": "pass",
-   "detail": "754 days checked, 0 differ []"
+   "detail": "755 days checked, 0 differ []"
   },
   {
    "id": "supply_avUSDx",
    "name": "avUSDx: contract supply equals all mints minus all burns, every day",
    "status": "pass",
-   "detail": "550 days checked, 0 differ []"
+   "detail": "551 days checked, 0 differ []"
   },
   {
    "id": "vault_avUSD",
    "name": "savUSD: totalAssets equals the avUSD in the vault minus unvested rewards, every day",
    "status": "pass",
-   "detail": "754 days, 0 differ []"
+   "detail": "755 days, 0 differ []"
   },
   {
    "id": "supply_avBTC",
    "name": "avBTC: contract supply equals all mints minus all burns, every day",
    "status": "pass",
-   "detail": "611 days checked, 0 differ []"
+   "detail": "612 days checked, 0 differ []"
   },
   {
    "id": "supply_savBTC",
    "name": "savBTC: contract supply equals all mints minus all burns, every day",
    "status": "pass",
-   "detail": "610 days checked, 0 differ []"
+   "detail": "611 days checked, 0 differ []"
   },
   {
    "id": "supply_avBTCx",
    "name": "avBTCx: contract supply equals all mints minus all burns, every day",
    "status": "pass",
-   "detail": "507 days checked, 0 differ []"
+   "detail": "508 days checked, 0 differ []"
   },
   {
    "id": "vault_avBTC",
    "name": "savBTC: totalAssets equals the avBTC in the vault minus unvested rewards, every day",
    "status": "pass",
-   "detail": "610 days, 0 differ []"
+   "detail": "611 days, 0 differ []"
   },
   {
    "id": "balances_avax",
    "name": "Avalanche: rebuilt balances of the largest holders equal balanceOf",
    "status": "pass",
-   "detail": "avUSD 250 checked, 0 differ, savUSD 250 checked, 0 differ, avUSDx 201 checked, 0 differ, avBTC 77 checked, 0 differ, savBTC 110 checked, 0 differ, avBTCx 56 checked, 0 differ"
+   "detail": "avUSD 250 checked, 0 differ, savUSD 250 checked, 0 differ, avUSDx 200 checked, 0 differ, avBTC 77 checked, 0 differ, savBTC 110 checked, 0 differ, avBTCx 56 checked, 0 differ"
   },
   {
    "id": "supply_avkBTC",
    "name": "avkBTC: contract supply equals all mints minus all burns, every day",
    "status": "pass",
-   "detail": "144 days checked, 0 differ []"
+   "detail": "145 days checked, 0 differ []"
   },
   {
    "id": "supply_savkBTC",
    "name": "savkBTC: contract supply equals all mints minus all burns, every day",
    "status": "pass",
-   "detail": "144 days checked, 0 differ []"
+   "detail": "145 days checked, 0 differ []"
   },
   {
    "id": "supply_avkBTCx",
    "name": "avkBTCx: contract supply equals all mints minus all burns, every day",
    "status": "pass",
-   "detail": "144 days checked, 0 differ []"
+   "detail": "145 days checked, 0 differ []"
   },
   {
    "id": "vault_avkBTC",
    "name": "savkBTC: totalAssets equals the avkBTC in the vault minus unvested rewards, every day",
    "status": "pass",
-   "detail": "144 days, 0 differ []"
+   "detail": "145 days, 0 differ []"
   },
   {
    "id": "balances_ink",
    "name": "Ink: rebuilt balances of the largest holders equal balanceOf",
    "status": "pass",
-   "detail": "avkBTC 24 checked, 0 differ, savkBTC 200 checked, 0 differ, avkBTCx 42 checked, 0 differ"
+   "detail": "avkBTC 23 checked, 0 differ, savkBTC 201 checked, 0 differ, avkBTCx 42 checked, 0 differ"
   },
   {
    "id": "days_avUSD",
@@ -190,9 +190,9 @@
    "id": "yield_avUSD",
    "name": "savUSD: 30-day yield from the vault rate and from the rewards released to stakers",
    "status": "pass",
-   "a": 7.5684,
-   "b": 7.5495,
-   "diff_pct": 0.2497,
+   "a": 7.5319,
+   "b": 7.5132,
+   "diff_pct": 0.2483,
    "tolerance_pct": 8
   },
   {
@@ -259,9 +259,9 @@
    "id": "yield_avBTC",
    "name": "savBTC: 30-day yield from the vault rate and from the rewards released to stakers",
    "status": "pass",
-   "a": 4.0605,
-   "b": 4.053,
-   "diff_pct": 0.1847,
+   "a": 4.0489,
+   "b": 4.0415,
+   "diff_pct": 0.1828,
    "tolerance_pct": 8
   },
   {
@@ -328,9 +328,9 @@
    "id": "yield_avETH",
    "name": "savETH: 30-day yield from the vault rate and from the rewards released to stakers",
    "status": "pass",
-   "a": 4.3793,
-   "b": 4.3725,
-   "diff_pct": 0.1553,
+   "a": 4.3873,
+   "b": 4.3804,
+   "diff_pct": 0.1573,
    "tolerance_pct": 8
   },
   {
@@ -397,17 +397,17 @@
    "id": "yield_avkBTC",
    "name": "savkBTC: 30-day yield from the vault rate and from the rewards released to stakers",
    "status": "pass",
-   "a": 2.7061,
-   "b": 2.7098,
-   "diff_pct": 0.1365,
+   "a": 2.6704,
+   "b": 2.6742,
+   "diff_pct": 0.1421,
    "tolerance_pct": 8
   },
   {
    "id": "bridge_avUSD",
    "name": "avUSD: tokens locked at home equal the bridged supply on all other chains (30 days, transfers under way allowed)",
    "status": "pass",
-   "a": 1057016.8432,
-   "b": 1057016.8432,
+   "a": 1057739.8732,
+   "b": 1057739.8732,
    "diff_pct": 0.0,
    "tolerance_pct": 2,
    "detail": ""
@@ -416,8 +416,8 @@
    "id": "bridge_savUSD",
    "name": "savUSD: tokens locked at home equal the bridged supply on all other chains (30 days, transfers under way allowed)",
    "status": "pass",
-   "a": 25135482.0748,
-   "b": 25135481.1728,
+   "a": 25135543.1864,
+   "b": 25135542.2844,
    "diff_pct": 0.0,
    "tolerance_pct": 2,
    "detail": ""
@@ -505,36 +505,36 @@
    "id": "tvl_avant",
    "name": "Total TVL now: contracts and Avant's own TVL figure",
    "status": "pass",
-   "a": 126472308.5122,
-   "b": 128037889.6857,
-   "diff_pct": 1.2227,
+   "a": 124412023.852,
+   "b": 125938970.0755,
+   "diff_pct": 1.2124,
    "tolerance_pct": 3
   },
   {
    "id": "tvl_llama_avalanche",
    "name": "Avalanche TVL now: contracts and DefiLlama",
    "status": "pass",
-   "a": 89656483.5224,
-   "b": 89776897.0,
-   "diff_pct": 0.1341,
+   "a": 89540293.299,
+   "b": 89579577.0,
+   "diff_pct": 0.0439,
    "tolerance_pct": 5
   },
   {
    "id": "tvl_llama_ethereum",
    "name": "Ethereum TVL now: contracts and DefiLlama",
    "status": "pass",
-   "a": 25528811.7799,
-   "b": 25407725.0,
-   "diff_pct": 0.4743,
+   "a": 24154638.6363,
+   "b": 24136541.0,
+   "diff_pct": 0.0749,
    "tolerance_pct": 5
   },
   {
    "id": "tvl_llama_ink",
    "name": "Ink TVL now: contracts and DefiLlama",
    "status": "pass",
-   "a": 11287013.2099,
-   "b": 11265288.0,
-   "diff_pct": 0.1925,
+   "a": 10717091.9166,
+   "b": 10719553.0,
+   "diff_pct": 0.023,
    "tolerance_pct": 5
   },
   {
@@ -551,38 +551,38 @@
     "a": 125386066.28615406,
     "b": 123906740.0
    },
-   "mean_abs_diff_pct": 0.1675,
+   "mean_abs_diff_pct": 0.1656,
    "first_over": []
   },
   {
    "id": "price_BTC",
-   "name": "BTC price at the end of 2026-12-31: Chainlink on Avalanche and DefiLlama",
+   "name": "BTC price at the end of 2027-01-01: Chainlink on Avalanche and DefiLlama",
    "status": "pass",
-   "a": 49310.9938,
-   "b": 49330.543,
-   "diff_pct": 0.0396,
+   "a": 47334.23,
+   "b": 47342.6834,
+   "diff_pct": 0.0179,
    "tolerance_pct": 1.5
   },
   {
    "id": "price_ETH",
-   "name": "ETH price at the end of 2026-12-31: Chainlink on Avalanche and DefiLlama",
+   "name": "ETH price at the end of 2027-01-01: Chainlink on Avalanche and DefiLlama",
    "status": "pass",
-   "a": 1597.8769,
-   "b": 1597.7703,
-   "diff_pct": 0.0067,
+   "a": 1548.9483,
+   "b": 1549.3188,
+   "diff_pct": 0.0239,
    "tolerance_pct": 1.5
   },
   {
    "id": "price_age",
    "name": "Chainlink prices were updated within the last 25 hours",
    "status": "pass",
-   "detail": "0.1 hours"
+   "detail": "0.2 hours"
   },
   {
    "id": "fees_sum",
    "name": "Fees: products add up to DefiLlama's total, every day",
    "status": "pass",
-   "days": 693,
+   "days": 694,
    "missing_days": 0,
    "days_over_tolerance": 0,
    "tolerance_pct": 1,
@@ -599,15 +599,15 @@
    "id": "fees_days",
    "name": "Fees: the last finished day is present",
    "status": "pass",
-   "detail": "latest day 2026-12-31"
+   "detail": "latest day 2027-01-01"
   },
   {
    "id": "fees_onchain",
    "name": "Fees over 30 days: DefiLlama, and rewards paid into the senior vaults / 0.9 (before the 10% fee)",
    "status": "pass",
-   "a": 554770,
-   "b": 550354,
-   "diff_pct": 0.796,
+   "a": 553312,
+   "b": 548946,
+   "diff_pct": 0.7891,
    "tolerance_pct": 5
   },
   {
@@ -746,26 +746,26 @@
    "id": "holders_avUSD",
    "name": "avUSD: holders rebuilt from events and the explorer's current count",
    "status": "pass",
-   "a": 1130,
-   "b": 1133,
-   "diff_pct": 0.2648,
+   "a": 1131,
+   "b": 1131,
+   "diff_pct": 0.0,
    "tolerance_pct": 3
   },
   {
    "id": "holders_savUSD",
    "name": "savUSD: holders rebuilt from events and the explorer's current count",
    "status": "pass",
-   "a": 722,
-   "b": 720,
-   "diff_pct": 0.277,
+   "a": 718,
+   "b": 719,
+   "diff_pct": 0.1391,
    "tolerance_pct": 3
   },
   {
    "id": "holders_avUSDx",
    "name": "avUSDx: holders rebuilt from events and the explorer's current count",
    "status": "pass",
-   "a": 201,
-   "b": 201,
+   "a": 200,
+   "b": 200,
    "diff_pct": 0.0,
    "tolerance_pct": 3
   },
@@ -800,8 +800,8 @@
    "id": "holders_avETH",
    "name": "avETH: holders rebuilt from events and the explorer's current count",
    "status": "pass",
-   "a": 34,
-   "b": 34,
+   "a": 33,
+   "b": 33,
    "diff_pct": 0.0,
    "tolerance_pct": 3
   },
@@ -827,8 +827,8 @@
    "id": "holders_avkBTC",
    "name": "avkBTC: holders rebuilt from events and the explorer's current count",
    "status": "pass",
-   "a": 24,
-   "b": 24,
+   "a": 23,
+   "b": 23,
    "diff_pct": 0.0,
    "tolerance_pct": 3
   },
@@ -836,9 +836,9 @@
    "id": "holders_savkBTC",
    "name": "savkBTC: holders rebuilt from events and the explorer's current count",
    "status": "pass",
-   "a": 200,
+   "a": 201,
    "b": 200,
-   "diff_pct": 0.0,
+   "diff_pct": 0.4975,
    "tolerance_pct": 3
   },
   {
@@ -846,8 +846,8 @@
    "name": "avkBTCx: holders rebuilt from events and the explorer's current count",
    "status": "pass",
    "a": 42,
-   "b": 42,
-   "diff_pct": 0.0,
+   "b": 41,
+   "diff_pct": 2.381,
    "tolerance_pct": 3
   }
  ]
